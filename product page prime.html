@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Porsche Watch Landing</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(to right, #123332, #fbffff);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      width: 1000px;
+      height: 600px;
+      display: flex;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    }
+
+    .left, .right {
+      flex: 1;
+      position: relative;
+      padding: 40px;
+      color: #000;
+    }
+
+    .left {
+      background-color: #ffd9be;
+    }
+
+    .right {
+      background-color: #123332;
+      color: #fff;
+    }
+
+    .nav {
+      display: flex;
+      gap: 20px;
+      margin-bottom: 40px;
+    }
+
+    .big-s {
+      position: absolute;
+      font-size: 200px;
+      font-weight: bold;
+      color: #000000;
+      top: 30%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      opacity: 0.5;
+      z-index: 0;
+    }
+
+    .pot {
+      position: absolute;
+      top: 60%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 2;
+      width: 400px;
+    }
+
+    .title {
+      position: absolute;
+      top: 48%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      font-size: 48px;
+      letter-spacing: 12px;
+      font-weight: bold;
+      z-index: 1;
+    }
+
+    .text-left {
+      position: absolute;
+      top: 60%;
+      left: 10%;
+      font-size: 20px;
+      color: #333;
+    }
+
+    .text-right {
+      position: absolute;
+      top: 60%;
+      right: 10%;
+      font-size: 20px;
+      color: #ccc;
+    }
+
+    .button {
+      position: absolute;
+      bottom: 10%;
+      left: 70%;
+      transform: translateX(-50%);
+      padding: 10px 20px;
+      background-color: rgb(255, 247, 247);
+      color: rgb(0, 0, 0);
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      font-weight: bold;
+      font-size: large;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      z-index: 3;
+      width: 250px;
+      height: 50px;
+    }
+
+    .footer {
+      position: absolute;
+      bottom: 20px;
+      left: 40px;
+      font-size: 12px;
+      color: #888;
+    }
+
+    .footer-right {
+      position: absolute;
+      bottom: 20px;
+      right: 40px;
+      font-size: 12px;
+      color: #888;
+    }
+
+    .side-bar {
+      position: absolute;
+      right: 10px;
+      top: 40%;
+      transform: rotate(90deg);
+      font-size: 12px;
+      letter-spacing: 2px;
+    }
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="left">
+      <div class="nav">
+        <span>Plantilla Prime is the advanced edition crafted for those who seek a deeper connection with their plants 
+          and a smarter, more responsive care experience.</span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <div class="text-left">Beginner-Friendly Setup<br><br><br><br>Wi-Fi connectivity <br> Remote Health Monitoring</div>
+    </div>
+    <div class="right">
+      <div class="nav" style="justify-content: flex-end;">
+        <span>It combines intelligent monitoring, expressive interaction, 
+          and seamless connectivity — making it the ideal choice for modern homes, mindful users, and busy lifestyles</span>
+        <span></span>
+        <span></span>
+      </div>
+      <div class="text-right">Upgraded Blissful Natural sounds<br><br>Multicolor Status LED</div>
+    </div>
+
+    <div class="big-s">Prime</div>
+    <img src="ChatGPT Image Jul 29, 2025, 11_12_06 AM (1)-cutout.png" class="pot" alt="watch"> 
+    <div class="title"><span style="color: #000"></span><span style="color: #fff"></span></div>
+    <button class="button">749/- Order Now</button>
+    
+    <div class="side-bar">SCROLL</div>
+  </div>
+</body>
+</html>

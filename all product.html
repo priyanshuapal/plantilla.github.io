@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>NFT Card Display</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 40px;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+
+    .card {
+      background-color: #1e1e1e;
+      width: 250px;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.6);
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+    }
+
+    .card img {
+      width: 100%;
+      height: auto;
+    }
+
+    .timer {
+      background-color: rgba(0, 0, 0, 0.6);
+      padding: 5px 10px;
+      position: absolute;
+      bottom: 10px;
+      left: 10px;
+      font-weight: bold;
+      border-radius: 8px;
+    }
+
+    .card-body {
+      padding: 15px;
+      position: relative;
+    }
+
+    .title {
+      font-size: 1.1em;
+      margin-bottom: 10px;
+    }
+
+    .info {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 10px;
+      font-size: 0.9em;
+      color: #aaa;
+    }
+
+    .owner {
+      display: flex;
+      align-items: center;
+    }
+
+    .owner img {
+      width: 25px;
+      height: 25px;
+      border-radius: 50%;
+      margin-right: 8px;
+    }
+
+    .bid {
+      font-weight: bold;
+      color: #fff;
+    }
+
+    .heart {
+      color: #ccc;
+      float: right;
+    }
+
+    .card-container {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .img-container {
+      position: relative;
+    }
+
+    .likes {
+      float: right;
+    }
+    
+    a {
+      color: #f3f3f3;
+      
+    }
+
+
+  </style>
+</head>
+<body>
+  <a href="product page Essential.html">
+  <div class="card-container">
+    <div class="card">
+      <div class="img-container">
+        <img src="ChatGPT Image Jul 29, 2025, 11_24_00 AM-Photoroom.png" alt="NFT 1">
+        <div class="timer">399/-</div>
+      </div>
+      <div class="card-body">
+        <div class="title">Essential <span class="heart">♥ 92</span></div>
+        <div class="owner">@Official</div>
+        <div class="info">
+          
+        </div>
+      </div>
+    </div>
+  </a>
+    <a href="product page prime.html">
+    <div class="card">
+      <div class="img-container">
+        <img src="ChatGPT Image Jul 29, 2025, 11_12_06 AM (1)-cutout.png" alt="NFT 2">
+        <div class="timer">749/-</div>
+      </div>
+      <div class="card-body">
+        <div class="title">Prime <span class="heart">♥ 92</span></div>
+        <div class="owner">@Official</div>
+        <div class="info">
+          
+        </div>
+      </div>
+    </div>
+  </a>
+
+  <a href="product page ace.html">
+    <div class="card">
+      <div class="img-container">
+        <img src="Gemini_Generated_Image_lekuaolekuaoleku-Photoroom.png" alt="NFT 3">
+        <div class="timer">1099/-</div>
+      </div>
+      <div class="card-body">
+        <div class="title">Ace <span class="heart">♥ 92</span></div>
+        <div class="owner">@Official</div>
+        <div class="info">
+          
+        </div>
+      </div>
+    </div>
+  </div>
+</a>
+</body>
+</html>
